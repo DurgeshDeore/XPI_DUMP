@@ -26,5 +26,18 @@
         <Direction>I</Direction>
       </BreakPointCondition>
     </DebuggerInstruction>
+    <DebuggerInstruction>
+      <bpID>1</bpID>
+      <flowID>2</flowID>
+      <stepID>2</stepID>
+      <isGoToStep>false</isGoToStep>
+      <sourceStepID>0</sourceStepID>
+      <sortOrder>1</sortOrder>
+      <Type>Breakpoint</Type>
+      <BreakPointCondition>
+        <ExpectedType>L</ExpectedType>
+        <Direction>I</Direction>
+      </BreakPointCondition>
+    </DebuggerInstruction>
   </DebuggerInstractionsList>
 </DebuggerData>

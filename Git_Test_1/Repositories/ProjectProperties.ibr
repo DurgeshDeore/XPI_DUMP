@@ -14,7 +14,7 @@
       <Name>Git_Test_1</Name>
       <Owner>Magic Software Enterprises Ltd</Owner>
       <Description />
-      <Last_Edited>1/8/2026 12:43:55 PM</Last_Edited>
+      <Last_Edited>1/8/2026 1:02:20 PM</Last_Edited>
       <ProjVer>c3hOcDBPaXlZcjExRkt4Y2piYTV6dz09</ProjVer>
       <Encoding>West European</Encoding>
       <ResourceFile>resources.xml</ResourceFile>
@@ -58,7 +58,7 @@
       <LocalProjPath />
     </VCInfo>
     <FlowAndBpLastId>
-      <LastFlowId>1</LastFlowId>
+      <LastFlowId>2</LastFlowId>
       <LastBpId>1</LastBpId>
     </FlowAndBpLastId>
     <ServerSettings>
