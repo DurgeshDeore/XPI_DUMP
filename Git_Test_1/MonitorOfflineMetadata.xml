@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectData projectKey="0427997d-34cd-47df-828a-1c83cba6920d">
+  <BusinessProcess>
+    <ID>1</ID>
+    <Name>Business Process-1</Name>
+    <Flow>
+      <ID>1</ID>
+      <Name>Flow-1</Name>
+      <Step>
+        <ID>1</ID>
+        <Name>BAM Utility</Name>
+      </Step>
+      <Step>
+        <ID>2</ID>
+        <Name>NOP</Name>
+      </Step>
+    </Flow>
+  </BusinessProcess>
+</ProjectData>
